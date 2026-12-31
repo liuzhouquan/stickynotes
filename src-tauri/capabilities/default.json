@@ -1,0 +1,20 @@
+{
+  "identifier": "desktop",
+  "windows": ["note-*", "library"],
+  "permissions": [
+    "core:default",
+    "dialog:allow-message",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-set-position",
+    "core:window:allow-start-dragging",
+    "core:window:allow-start-resize-dragging",
+    "core:window:allow-set-size",
+    "core:window:allow-set-min-size",
+    "core:window:allow-set-max-size",
+    "core:window:allow-show",
+    "core:window:allow-set-focus",
+    "core:window:allow-unmaximize",
+    "core:window:allow-maximize",
+    "core:window:allow-set-title"
+  ]
+}

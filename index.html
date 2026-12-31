@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FoldNote</title>
+  </head>
+  <body>
+    <header>
+      <button id="fold" aria-label="收起" title="收起 Ctrl+M">
+        <svg viewBox="0 0 16 16"><path d="m3 10 5-5 5 5" /></svg>
+      </button>
+      <div id="title"></div>
+      <button id="more" title="便签菜单" aria-label="便签菜单">
+        <svg viewBox="0 0 16 16"><path d="M3 8h.1M8 8h.1M13 8h.1" stroke-width="2.6" /></svg>
+      </button>
+    </header>
+    <section id="find" hidden>
+      <div>
+        <input id="term" placeholder="查找" aria-label="查找" /><span id="count"></span
+        ><button id="prev" title="上一处">↑</button><button id="next" title="下一处">↓</button
+        ><button id="end" title="结束查找">×</button>
+      </div>
+      <div>
+        <input id="replacement" placeholder="替换为" aria-label="替换为" /><label
+          ><input id="exact" type="checkbox" />Aa</label
+        ><button id="one">替换</button><button id="every">全部</button>
+      </div>
+    </section>
+    <main></main>
+    <div id="error" role="alert" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

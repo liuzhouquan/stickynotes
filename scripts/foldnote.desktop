@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FoldNote
+Name[zh_CN]=FoldNote 便签
+Exec=foldnote
+Icon=foldnote
+Terminal=false
+Categories=Utility;TextEditor;
